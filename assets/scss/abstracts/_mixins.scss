@@ -1,0 +1,7 @@
+@use "./variables" as *;
+
+@mixin rwd($screen){
+    @media (max-width:map-get($breakpoints,$screen)) {
+        @content;
+    }
+}

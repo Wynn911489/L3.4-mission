@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="../assets/scss/main.scss" />
+    <title>會員登入</title>
+</head>
+
+<body>
+    <%- include('./layout/header'); %>
+        <main class="d-flex auth-container">
+            <!-- 左側 -->
+            <picture>
+                <source srcset="/assets/images/login-sm.png" media="(max-width: 767px)" />
+                <img class="mr-24 mr-md-0 auth-banner" src="/assets/images/login.png" alt="">
+            </picture>
+            <!-- 右側 -->
+            <div class="auth-card">
+                <h1 class="text-center h3 h4-md mb-32 mb-md-24 fw-700">歡迎！</h1>
+                <input class="d-none" type="radio" name="auth-form" id="auth-login" checked>
+                <input class="d-none" type="radio" name="auth-form" id="auth-register">
+                <!-- 切換"登入"、"註冊" -->
+                <div class="d-flex mb-32">
+                    <label for="auth-login" class="form-label text-center h6 fw-700">登入</label>
+                    <label for="auth-register" class="form-label text-center h6 fw-700">註冊</label>
+                </div>
+                <!-- 登入頁面 -->
+                <ul class="login-card" id="login">
+                    <li><a href="https://www.facebook.com/"><img class="m-12" src="/assets/images/facebook.svg" alt=""
+                                srcset="">Facebook 登入</a></li>
+                    <li><a href="https://account.apple.com/"><img class="m-12" src="/assets/images/apple.svg" alt=""
+                                srcset="">Apple 登入</a></li>
+                    <li><a href="https://accounts.google.com/"><img class="m-12" src="/assets/images/google.svg" alt=""
+                                srcset="">Google 登入</a></li>
+                </ul>
+                <!-- 註冊頁面 -->
+                <ul class="register-card" id="register">
+                    <li><a href="https://www.facebook.com/"><img class="m-12" src="/assets/images/facebook.svg" alt=""
+                                srcset="">Facebook 綁定帳號</a></li>
+                    <li><a href="https://account.apple.com/"><img class="m-12" src="/assets/images/apple.svg" alt=""
+                                srcset="">Apple 綁定帳號</a></li>
+                    <li><a href="https://accounts.google.com/"><img class="m-12" src="/assets/images/google.svg" alt=""
+                                srcset="">Google 綁定帳號</a></li>
+                </ul>
+            </div>
+        </main>
+        <!-- 頁尾 -->
+        <%- include('./layout/footer'); %>
+</body>
+
+</html>

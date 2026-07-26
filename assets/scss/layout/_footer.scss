@@ -1,0 +1,30 @@
+@use "../abstracts/variables" as *;
+
+//頁尾
+
+footer {
+    background-color: $neutral-100;
+    .footer-container {
+        max-width: 1296px;
+        margin: 0 auto;
+        a {
+            transition: all 0.3s ease-in-out;
+
+            &:hover {
+                color: $neutral-500;
+            }
+        }
+
+        p {
+            color:  $neutral-600;
+            font-weight: 400;
+            text-align: center;
+
+            &:first-of-type {
+                border-top: 1px solid $neutral-300;
+            }
+        }
+    }
+
+    
+}

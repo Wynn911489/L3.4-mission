@@ -1,0 +1,17 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+header li,
+header i {
+    transition: all 0.3s ease-in-out;
+
+    &:hover {
+        color: $neutral-500;
+    }
+}
+
+//右上 登入icon
+.bi-person {
+    font-size: 20px;
+}
+

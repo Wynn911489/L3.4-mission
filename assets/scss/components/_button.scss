@@ -1,0 +1,45 @@
+// 按鈕
+@use "../abstracts/variables" as *;
+
+.btn {
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  background-color: transparent;
+  padding: 12px 24px;
+  border-radius: 4px;
+}
+
+.btn-dark {
+  background-color: $neutral-900;
+  color: #ffffff;
+  transition: all 0.5s ease-in-out;
+
+  &:hover {
+    background-color: $neutral-600;
+    color: $neutral-100;
+  }
+}
+
+.btn-light {
+  color: var(--neutral-900);
+  border: 1px solid $neutral-900;
+  transition: all 0.3s ease-in-out;
+
+  &:hover {
+    background-color: $neutral-900;
+    color: $neutral-100;
+  }
+}
+
+.btn-primary {
+  background-color: $primary-300;
+  color: $neutral-900;
+  transition: all .2s ease-in-out;
+
+  &:hover {
+    color: $primary-400;
+  }
+}

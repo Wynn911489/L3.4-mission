@@ -1,0 +1,73 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.whislist-contaier {
+    max-width: 636px;
+    margin: 0 auto 64px;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+}
+
+
+.bi-check-lg {
+    color: $primary-500;
+    background-color: $primary-300;
+    border-radius: 999px;
+    font-size: 24px;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    margin-right: 16px;
+
+    @include rwd("md"){
+        font-size: 20px;
+        width: 32px;
+        height: 32px;
+        margin-right: 16px;
+    }
+}
+
+.opening-hours {
+    background-color: $primary-100;
+    color: $primary-400;
+
+    i {
+        font-size: 24px;
+    }
+}
+
+
+.whislist-contaier li {
+        border: 1px solid inherit;
+        transition: box-shadow 0.3s ease;
+    &:not(:last-child):hover {
+        border: 1px solid $neutral-400;
+        box-shadow: 5px 5px 12px rgba(0, 0, 0, 0.08);
+        border-radius: 4px;
+    }
+
+    img {
+        max-width: 120px;
+    }
+
+    .wish-items {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+
+        span {
+            color: $neutral-600;
+            margin-right: 12px;
+        }
+
+        .item-price {
+            align-self: end;
+            @include rwd("md"){
+                 align-self: start;
+            }
+        }
+    }
+}

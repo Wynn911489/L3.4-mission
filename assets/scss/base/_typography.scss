@@ -1,0 +1,150 @@
+@use "../abstracts/variables" as *;
+
+.display1 {
+    font-size: 64px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.display2 {
+    font-size: 48px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.h2 {
+    font-size: 32px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.h3 {
+    font-size: 28px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.h4 {
+    font-size: 24px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.h5 {
+    font-size: 20px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.h6 {
+    font-size: 16px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.label-md {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.label-sm {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.paragraph-md {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.paragraph-sm {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+@media (max-width:767px) {
+
+    .display2-md {
+        font-size: 48px;
+        line-height: 1.2;
+        font-weight: 700;
+    }
+
+    .h1-md {
+        font-size: 40px;
+        line-height: 1.2;
+        font-weight: 700;
+    }
+
+    .h2-md {
+        font-size: 32px;
+        line-height: 1.2;
+        font-weight: 700;
+    }
+
+    .h3-md {
+        font-size: 28px;
+        line-height: 1.2;
+        font-weight: 700;
+    }
+
+    .h4-md {
+        font-size: 24px;
+        line-height: 1.2;
+        font-weight: 700;
+    }
+
+    .h5-md {
+        font-size: 20px;
+        line-height: 1.2;
+        font-weight: 700;
+    }
+
+    .h6-md {
+        font-size: 16px;
+        line-height: 1.2;
+        font-weight: 700;
+    }
+
+
+    .label-sm-md {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .paragraph-sm-md {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+}
+
+
+.fw-400 {
+    font-weight: 400;
+}
+
+.fw-700 {
+    font-weight: 700;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-primary-300 {
+    color: $primary-300;
+}
+
+.text-neutral-500 {
+    color: $neutral-500;
+}
+
+.text-neutral-600 {
+    color: $neutral-600;
+}

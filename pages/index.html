@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="zh-TW">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="../assets/scss/main.scss" />
+  <title>index</title>
+</head>
+
+<body>
+  <%- include('./layout/header'); %>
+    <!-- mobile 商品列表、品牌故事 -->
+    <ul class="d-none d-md-flex">
+      <li class=""><a class="label-md py-12 bg-primary-200" href="product-list.html">商品列表</a></li>
+      <li class=""><a class="label-md py-12 bg-primary-100" href="brand-story.html">品牌故事</a></li>
+    </ul>
+    <main>
+      <!-- banner -->
+      <section class="banner">
+        <div class="banner-text">
+          <h1 class="display1 display2-md mb-16 ">URBNSTEP</h1>
+          <h3 class="h3 h5-md mb-48">Your Step, Your Statement</h3>
+          <button class="btn btn-primary" type="button"><a href="wishlist.html">立即購買</a></button>
+        </div>
+      </section>
+      <!-- 新品上市 -->
+      <section class="container py-64 py-md-40 mb-64 mb-md-0">
+        <h2 class="display2 h2-md mb-12 mb-md-8 text-center">New Arrival</h2>
+        <h3 class="h2 h4-md mb-32 text-center">新品上市</h3>
+        <div class="d-flex flex-wrap">
+          <ul class="row">
+            <li class="col-6 col-md-2 h5 mb-40 ">
+              <img class="mb-12 new-goods new-goods" src="/assets/images/new-1.png" alt="" />
+              <h4 class="mb-4">Monoverse</h4>
+              <span>NT$3,600</span>
+            </li>
+            <li class="col-6 col-md-2 h5 mb-40">
+              <img class="mb-12 new-goods" src="/assets/images/new-2.png" alt="" />
+              <h4 class="mb-4">PLATFORM 404</h4>
+              <span>NT$2,600</span>
+            </li>
+            <li class="col-6 col-md-2 h5">
+              <img class="mb-12 new-goods" src="/assets/images/new-3.png" alt="" />
+              <h4 class="mb-4">URBN Force</h4>
+              <span>NT$3,200</span>
+            </li>
+            <li class="col-6 col-md-2 h5">
+              <img class="mb-12 new-goods" src="/assets/images/new-4.png" alt="" />
+              <h4 class="mb-4">Mode90</h4>
+              <span>NT$4,000</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- 熱銷補貨hot-restock -->
+      <section class="container py-64 py-md-40 ">
+        <h2 class="h2 h4-md mb-16 py-5">熱銷補貨</h2>
+        <ul class="row d-md-flex hot-restock-row-md">
+          <li class="col-3 hot-restock">
+            <img src="/assets/images/product-3.png" alt="" />
+            <span class="label-sm">人氣 No.1</span>
+          </li>
+          <li class="col-3 hot-restock">
+            <img src="/assets/images/product.png" alt="" />
+            <span class="label-sm">人氣 No.1</span>
+          </li>
+          <li class="col-3 hot-restock">
+            <img src="/assets/images/product-8.png" alt="" />
+            <span class="label-sm">人氣 No.1</span>
+          </li>
+          <li class="col-3 hot-restock">
+            <img src="/assets/images/product-4.png" alt="" />
+            <span class="label-sm">人氣 No.1</span>
+          </li>
+        </ul>
+      </section>
+      <!-- 活動輪播carousel -->
+      <section class="carousel-wrapper my-48 my-md-24 text-center">
+        <!-- 輪播點點 隱藏的input -->
+        <input class="d-none" type="radio" name="carousel-toggle" id="carousel-1" checked />
+        <input class="d-none" type="radio" name="carousel-toggle" id="carousel-2" />
+        <input class="d-none" type="radio" name="carousel-toggle" id="carousel-3" />
+        <input class="d-none" type="radio" name="carousel-toggle" id="carousel-4" />
+
+        <div class="promo-carousel d-flex">
+          <!-- 輪播1 -->
+          <div class="promo-slide" id="slide-1">
+            <h2 class=" mb-16 d-md-flex flex-column-md ">
+              <span class="display2 h2-md">URBNSTEP</span>
+              <span class="h1 h3-md text-primary-300 x">x</span>
+              <span class="display2 h2-md">Kevin Chen</span>
+            </h2>
+            <h4 class="h2 h5-md mb-32">跨界聯名，限量發售</h4>
+            <p class="text-neutral-500 fw-400 mb-48 d-md-none">
+              新銳漫畫家 Kevin Chen 親自操刀設計，街頭能量全面引爆！
+            </p>
+            <p class="text-neutral-500 fw-400 mb-48 d-none d-md-block">
+              新銳漫畫家 Kevin Chen 親自操刀設計</br>街頭能量全面引爆！
+            </p>
+            <button class="btn btn-primary" type="button"><a href="wishlist.html">立即購買</a></button>
+            <img class="star" src="/assets/images/star.svg" alt="" />
+            <img class="sparkle" src="/assets/images/sparkle.svg" alt="" />
+          </div>
+          <!-- 輪播2 -->
+          <div class="promo-slide" id="slide-2">
+            <h2 class="display2 mb-16">
+              <span>URBNSTEP</span>
+              <span class="h1 text-primary-300 x">x</span>
+              <span>Kevin Chen</span>
+            </h2>
+            <h4 class="h2 mb-32">跨界聯名，限量發售</h4>
+            <p class="text-neutral-500 fw-400 mb-48">
+              新銳漫畫家 Kevin Chen 親自操刀設計，街頭能量全面引爆！
+            </p>
+            <button class="btn btn-primary" type="button"><a href="wishlist.html">立即購買</a></button>
+            <img class="star" src="/assets/images/star.svg" alt="" />
+            <img class="sparkle" src="/assets/images/sparkle.svg" alt="" />
+          </div>
+          <!-- 輪播3 -->
+          <div class="promo-slide" id="slide-3">
+            <h2 class="display2 mb-16">
+              <span>URBNSTEP</span>
+              <span class="h1 text-primary-300 x">x</span>
+              <span>Kevin Chen</span>
+            </h2>
+            <h4 class="h2 mb-32">跨界聯名，限量發售</h4>
+            <p class="text-neutral-500 fw-400 mb-48">
+              新銳漫畫家 Kevin Chen 親自操刀設計，街頭能量全面引爆！
+            </p>
+            <button class="btn btn-primary" type="button"><a href="wishlist.html">立即購買</a></button>
+            <img class="star" src="/assets/images/star.svg" alt="" />
+            <img class="sparkle" src="/assets/images/sparkle.svg" alt="" />
+          </div>
+          <!-- 輪播4 -->
+          <div class="promo-slide" id="slide-4">
+            <h2 class="display2 mb-16">
+              <span>URBNSTEP</span>
+              <span class="h1 text-primary-300 x">x</span>
+              <span>Kevin Chen</span>
+            </h2>
+            <h4 class="h2 mb-32">跨界聯名，限量發售</h4>
+            <p class="text-neutral-500 fw-400 mb-48">
+              新銳漫畫家 Kevin Chen 親自操刀設計，街頭能量全面引爆！
+            </p>
+            <button class="btn btn-primary" type="button"><a href="wishlist.html">立即購買</a></button>
+            <img class="star" src="/assets/images/star.svg" alt="" />
+            <img class="sparkle" src="/assets/images/sparkle.svg" alt="" />
+          </div>
+        </div>
+
+        <!-- 輪播點點 -->
+        <div class="carousel-dots d-flex d-md-none">
+          <label class="dot" for="carousel-1"></label>
+          <label class="dot" for="carousel-2"></label>
+          <label class="dot" for="carousel-3"></label>
+          <label class="dot" for="carousel-4"></label>
+        </div>
+      </section>
+
+      <!-- 系列選購series -->
+      <section class="container py-64 py-md-40">
+        <h2 class="h2 h4-md mb-16">依系列選購</h2>
+        <ul class="row">
+          <li class="col-3 col-md-2 mb-md-12 series">
+            <img src="/assets/images/product-6.png" alt="" />
+            <div class="series-text">
+              <h3 class="h3 h6-md mb-8">URBN RUNNER</h3>
+              <h4 class="h4 h6-md">慢跑系列</h4>
+            </div>
+          </li>
+          <li class="col-3 col-md-2 mb-md-12 series">
+            <img src="/assets/images/product-11.png" alt="" />
+            <div class="series-text">
+              <h3 class="h3 h6-md mb-8">STREETMODE</h3>
+              <h4 class="h4 h6-md">滑板系列</h4>
+            </div>
+          </li>
+          <li class="col-3 col-md-2 series">
+            <img src="/assets/images/product-9.png" alt="" />
+            <div class="series-text">
+              <h3 class="h3 h6-md mb-8">CHUNK DISTRICT</h3>
+              <h4 class="h4 h6-md">厚底系列</h4>
+            </div>
+          </li>
+          <li class="col-3 col-md-2 series">
+            <img src="/assets/images/product-10.png" alt="" />
+            <div class="series-text">
+              <h3 class="h3 h6-md mb-8">COLLAB ZONE</h3>
+              <h4 class="h4 h6-md">聯名企劃</h4>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <!-- 穿搭Inspo -->
+      <section class="container py-64 py-md-40 mb-48 mb-md-24">
+        <h2 class="h2 h4-md mb-16">穿搭靈感</h2>
+        <div class="inspo-row">
+          <div class="inspo-col-4">
+            <div class="inspo-row ">
+              <img class="inspo-col-6" src="/assets/images/inspiration-1.png" alt="" />
+              <img class="inspo-col-6" src="/assets/images/inspiration-2.png" alt="" />
+              <img class="inspo-col-12" src="/assets/images/inspiration-3.png" alt="" />
+            </div>
+          </div>
+          <div class="inspo-col-4">
+            <div class="inspo-row ">
+              <img class="inspo-col-6 " src="/assets/images/inspiration-4.png" alt="" />
+              <img class="inspo-col-6 " src="/assets/images/inspiration-5.png" alt="" />
+              <img class="inspo-col-6 " src="/assets/images/inspiration-6.png" alt="" />
+              <img class="inspo-col-6 " src="/assets/images/inspiration-7.png" alt="" />
+              <img class="inspo-col-6 " src="/assets/images/inspiration-8.png" alt="" />
+              <img class="inspo-col-6 " src="/assets/images/inspiration-9.png" alt="" />
+            </div>
+          </div>
+          <div class="inspo-col-4 ">
+            <div class="inspo-row ">
+              <img class="inspo-col-12 " src="/assets/images/inspiration-10.png" alt="" />
+              <img class="inspo-col-6 " src="/assets/images/inspiration-11.png" alt="" />
+              <img class="inspo-col-6 " src="/assets/images/inspiration-12.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <%- include("./layout/joinUs.ejs"); %>
+    <%- include('./layout/footer'); %>
+        <script type="module" src="../main.js"></script>
+</body>
+
+</html>
